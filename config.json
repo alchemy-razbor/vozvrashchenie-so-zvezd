@@ -179,7 +179,48 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c01/audio.m4a",
+            "duration": 156.85,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c01/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 35.64,
+                "src": "media/short_decks/c01/s01.webp",
+                "depth": "media/short_decks/c01/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 60.0,
+                "src": "media/short_decks/c01/s02.webp",
+                "depth": "media/short_decks/c01/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.4,
+                "src": "media/short_decks/c01/s03.webp",
+                "depth": "media/short_decks/c01/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 116.92,
+                "src": "media/short_decks/c01/s04.webp",
+                "depth": "media/short_decks/c01/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 130.52,
+                "src": "media/short_decks/c01/s05.webp",
+                "depth": "media/short_decks/c01/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c02_ch00_1",
@@ -190,7 +231,48 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c02/audio.m4a",
+            "duration": 128.08,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c02/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 32.18,
+                "src": "media/short_decks/c02/s01.webp",
+                "depth": "media/short_decks/c02/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.68,
+                "src": "media/short_decks/c02/s02.webp",
+                "depth": "media/short_decks/c02/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 70.36,
+                "src": "media/short_decks/c02/s03.webp",
+                "depth": "media/short_decks/c02/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 86.68,
+                "src": "media/short_decks/c02/s04.webp",
+                "depth": "media/short_decks/c02/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 108.62,
+                "src": "media/short_decks/c02/s05.webp",
+                "depth": "media/short_decks/c02/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c03_ch00_2",
@@ -201,7 +283,48 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c03/audio.m4a",
+            "duration": 112.97,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c03/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 22.72,
+                "src": "media/short_decks/c03/s01.webp",
+                "depth": "media/short_decks/c03/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.22,
+                "src": "media/short_decks/c03/s02.webp",
+                "depth": "media/short_decks/c03/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.6,
+                "src": "media/short_decks/c03/s03.webp",
+                "depth": "media/short_decks/c03/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.48,
+                "src": "media/short_decks/c03/s04.webp",
+                "depth": "media/short_decks/c03/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 93.24,
+                "src": "media/short_decks/c03/s05.webp",
+                "depth": "media/short_decks/c03/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -375,7 +498,54 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c04/audio.m4a",
+            "duration": 109.09,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c04/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 20.98,
+                "src": "media/short_decks/c04/s01.webp",
+                "depth": "media/short_decks/c04/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 29.06,
+                "src": "media/short_decks/c04/s02.webp",
+                "depth": "media/short_decks/c04/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.16,
+                "src": "media/short_decks/c04/s03.webp",
+                "depth": "media/short_decks/c04/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 56.96,
+                "src": "media/short_decks/c04/s04.webp",
+                "depth": "media/short_decks/c04/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.54,
+                "src": "media/short_decks/c04/s05.webp",
+                "depth": "media/short_decks/c04/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.34,
+                "src": "media/short_decks/c04/s06.webp",
+                "depth": "media/short_decks/c04/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -554,7 +724,48 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c05/audio.m4a",
+            "duration": 133.65,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c05/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 7.18,
+                "src": "media/short_decks/c05/s01.webp",
+                "depth": "media/short_decks/c05/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.1,
+                "src": "media/short_decks/c05/s02.webp",
+                "depth": "media/short_decks/c05/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.1,
+                "src": "media/short_decks/c05/s03.webp",
+                "depth": "media/short_decks/c05/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.18,
+                "src": "media/short_decks/c05/s04.webp",
+                "depth": "media/short_decks/c05/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 115.2,
+                "src": "media/short_decks/c05/s05.webp",
+                "depth": "media/short_decks/c05/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -753,7 +964,54 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c06/audio.m4a",
+            "duration": 111.18,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c06/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 19.84,
+                "src": "media/short_decks/c06/s01.webp",
+                "depth": "media/short_decks/c06/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.62,
+                "src": "media/short_decks/c06/s02.webp",
+                "depth": "media/short_decks/c06/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 54.34,
+                "src": "media/short_decks/c06/s03.webp",
+                "depth": "media/short_decks/c06/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 60.84,
+                "src": "media/short_decks/c06/s04.webp",
+                "depth": "media/short_decks/c06/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.8,
+                "src": "media/short_decks/c06/s05.webp",
+                "depth": "media/short_decks/c06/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 90.68,
+                "src": "media/short_decks/c06/s06.webp",
+                "depth": "media/short_decks/c06/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -947,7 +1205,48 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c07/audio.m4a",
+            "duration": 120.16,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c07/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 11.46,
+                "src": "media/short_decks/c07/s01.webp",
+                "depth": "media/short_decks/c07/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 42.2,
+                "src": "media/short_decks/c07/s02.webp",
+                "depth": "media/short_decks/c07/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.94,
+                "src": "media/short_decks/c07/s03.webp",
+                "depth": "media/short_decks/c07/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 83.72,
+                "src": "media/short_decks/c07/s04.webp",
+                "depth": "media/short_decks/c07/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 102.78,
+                "src": "media/short_decks/c07/s05.webp",
+                "depth": "media/short_decks/c07/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1146,7 +1445,42 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c08/audio.m4a",
+            "duration": 131.22,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c08/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 18.88,
+                "src": "media/short_decks/c08/s01.webp",
+                "depth": "media/short_decks/c08/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.68,
+                "src": "media/short_decks/c08/s02.webp",
+                "depth": "media/short_decks/c08/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 104.1,
+                "src": "media/short_decks/c08/s03.webp",
+                "depth": "media/short_decks/c08/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 113.8,
+                "src": "media/short_decks/c08/s04.webp",
+                "depth": "media/short_decks/c08/s04_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1355,7 +1689,54 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c09/audio.m4a",
+            "duration": 114.8,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c09/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 20.18,
+                "src": "media/short_decks/c09/s01.webp",
+                "depth": "media/short_decks/c09/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 31.3,
+                "src": "media/short_decks/c09/s02.webp",
+                "depth": "media/short_decks/c09/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.9,
+                "src": "media/short_decks/c09/s03.webp",
+                "depth": "media/short_decks/c09/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.4,
+                "src": "media/short_decks/c09/s04.webp",
+                "depth": "media/short_decks/c09/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 74.06,
+                "src": "media/short_decks/c09/s05.webp",
+                "depth": "media/short_decks/c09/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.84,
+                "src": "media/short_decks/c09/s06.webp",
+                "depth": "media/short_decks/c09/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c10_ch06_1",
@@ -1366,7 +1747,48 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c10/audio.m4a",
+            "duration": 107.25,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c10/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 38.46,
+                "src": "media/short_decks/c10/s01.webp",
+                "depth": "media/short_decks/c10/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 51.8,
+                "src": "media/short_decks/c10/s02.webp",
+                "depth": "media/short_decks/c10/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.8,
+                "src": "media/short_decks/c10/s03.webp",
+                "depth": "media/short_decks/c10/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.8,
+                "src": "media/short_decks/c10/s04.webp",
+                "depth": "media/short_decks/c10/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.8,
+                "src": "media/short_decks/c10/s05.webp",
+                "depth": "media/short_decks/c10/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1570,7 +1992,48 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c11/audio.m4a",
+            "duration": 127.62,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c11/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 41.08,
+                "src": "media/short_decks/c11/s01.webp",
+                "depth": "media/short_decks/c11/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.7,
+                "src": "media/short_decks/c11/s02.webp",
+                "depth": "media/short_decks/c11/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.38,
+                "src": "media/short_decks/c11/s03.webp",
+                "depth": "media/short_decks/c11/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.06,
+                "src": "media/short_decks/c11/s04.webp",
+                "depth": "media/short_decks/c11/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 109.14,
+                "src": "media/short_decks/c11/s05.webp",
+                "depth": "media/short_decks/c11/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1769,7 +2232,54 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c12/audio.m4a",
+            "duration": 120.77,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c12/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 20.82,
+                "src": "media/short_decks/c12/s01.webp",
+                "depth": "media/short_decks/c12/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 30.24,
+                "src": "media/short_decks/c12/s02.webp",
+                "depth": "media/short_decks/c12/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 43.64,
+                "src": "media/short_decks/c12/s03.webp",
+                "depth": "media/short_decks/c12/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.16,
+                "src": "media/short_decks/c12/s04.webp",
+                "depth": "media/short_decks/c12/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 83.86,
+                "src": "media/short_decks/c12/s05.webp",
+                "depth": "media/short_decks/c12/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.9,
+                "src": "media/short_decks/c12/s06.webp",
+                "depth": "media/short_decks/c12/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1913,7 +2423,42 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c13/audio.m4a",
+            "duration": 122.28,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c13/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 6.78,
+                "src": "media/short_decks/c13/s01.webp",
+                "depth": "media/short_decks/c13/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.38,
+                "src": "media/short_decks/c13/s02.webp",
+                "depth": "media/short_decks/c13/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 76.46,
+                "src": "media/short_decks/c13/s03.webp",
+                "depth": "media/short_decks/c13/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 91.6,
+                "src": "media/short_decks/c13/s04.webp",
+                "depth": "media/short_decks/c13/s04_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2092,7 +2637,48 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c14/audio.m4a",
+            "duration": 119.89,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c14/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 41.48,
+                "src": "media/short_decks/c14/s01.webp",
+                "depth": "media/short_decks/c14/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.62,
+                "src": "media/short_decks/c14/s02.webp",
+                "depth": "media/short_decks/c14/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.72,
+                "src": "media/short_decks/c14/s03.webp",
+                "depth": "media/short_decks/c14/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.56,
+                "src": "media/short_decks/c14/s04.webp",
+                "depth": "media/short_decks/c14/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 108.56,
+                "src": "media/short_decks/c14/s05.webp",
+                "depth": "media/short_decks/c14/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2251,7 +2837,54 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c15/audio.m4a",
+            "duration": 121.97,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c15/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.54,
+                "src": "media/short_decks/c15/s01.webp",
+                "depth": "media/short_decks/c15/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 20.94,
+                "src": "media/short_decks/c15/s02.webp",
+                "depth": "media/short_decks/c15/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.28,
+                "src": "media/short_decks/c15/s03.webp",
+                "depth": "media/short_decks/c15/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 58.6,
+                "src": "media/short_decks/c15/s04.webp",
+                "depth": "media/short_decks/c15/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 93.02,
+                "src": "media/short_decks/c15/s05.webp",
+                "depth": "media/short_decks/c15/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.74,
+                "src": "media/short_decks/c15/s06.webp",
+                "depth": "media/short_decks/c15/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2430,7 +3063,48 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c16/audio.m4a",
+            "duration": 129.94,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c16/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 16.84,
+                "src": "media/short_decks/c16/s01.webp",
+                "depth": "media/short_decks/c16/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.62,
+                "src": "media/short_decks/c16/s02.webp",
+                "depth": "media/short_decks/c16/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.22,
+                "src": "media/short_decks/c16/s03.webp",
+                "depth": "media/short_decks/c16/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.22,
+                "src": "media/short_decks/c16/s04.webp",
+                "depth": "media/short_decks/c16/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 106.8,
+                "src": "media/short_decks/c16/s05.webp",
+                "depth": "media/short_decks/c16/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c17_ch12_1",
@@ -2441,7 +3115,48 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c17/audio.m4a",
+            "duration": 107.09,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c17/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 35.82,
+                "src": "media/short_decks/c17/s01.webp",
+                "depth": "media/short_decks/c17/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 42.54,
+                "src": "media/short_decks/c17/s02.webp",
+                "depth": "media/short_decks/c17/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.16,
+                "src": "media/short_decks/c17/s03.webp",
+                "depth": "media/short_decks/c17/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.68,
+                "src": "media/short_decks/c17/s04.webp",
+                "depth": "media/short_decks/c17/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 91.48,
+                "src": "media/short_decks/c17/s05.webp",
+                "depth": "media/short_decks/c17/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c18_ch12_2",
@@ -2452,7 +3167,48 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c18/audio.m4a",
+            "duration": 121.49,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c18/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 31.2,
+                "src": "media/short_decks/c18/s01.webp",
+                "depth": "media/short_decks/c18/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.86,
+                "src": "media/short_decks/c18/s02.webp",
+                "depth": "media/short_decks/c18/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.7,
+                "src": "media/short_decks/c18/s03.webp",
+                "depth": "media/short_decks/c18/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 76.4,
+                "src": "media/short_decks/c18/s04.webp",
+                "depth": "media/short_decks/c18/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 102.76,
+                "src": "media/short_decks/c18/s05.webp",
+                "depth": "media/short_decks/c18/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2641,7 +3397,48 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c19/audio.m4a",
+            "duration": 127.64,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c19/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 33.14,
+                "src": "media/short_decks/c19/s01.webp",
+                "depth": "media/short_decks/c19/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 58.12,
+                "src": "media/short_decks/c19/s02.webp",
+                "depth": "media/short_decks/c19/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 78.1,
+                "src": "media/short_decks/c19/s03.webp",
+                "depth": "media/short_decks/c19/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 95.68,
+                "src": "media/short_decks/c19/s04.webp",
+                "depth": "media/short_decks/c19/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 110.82,
+                "src": "media/short_decks/c19/s05.webp",
+                "depth": "media/short_decks/c19/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c20_ch13_1",
@@ -2652,7 +3449,48 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c20/audio.m4a",
+            "duration": 132.52,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c20/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 13.38,
+                "src": "media/short_decks/c20/s01.webp",
+                "depth": "media/short_decks/c20/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.82,
+                "src": "media/short_decks/c20/s02.webp",
+                "depth": "media/short_decks/c20/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 67.54,
+                "src": "media/short_decks/c20/s03.webp",
+                "depth": "media/short_decks/c20/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 104.68,
+                "src": "media/short_decks/c20/s04.webp",
+                "depth": "media/short_decks/c20/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 126.68,
+                "src": "media/short_decks/c20/s05.webp",
+                "depth": "media/short_decks/c20/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c21_ch13_2",
@@ -2663,7 +3501,48 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c21/audio.m4a",
+            "duration": 116.08,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c21/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 16.74,
+                "src": "media/short_decks/c21/s01.webp",
+                "depth": "media/short_decks/c21/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 39.64,
+                "src": "media/short_decks/c21/s02.webp",
+                "depth": "media/short_decks/c21/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 87.54,
+                "src": "media/short_decks/c21/s03.webp",
+                "depth": "media/short_decks/c21/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.1,
+                "src": "media/short_decks/c21/s04.webp",
+                "depth": "media/short_decks/c21/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 106.98,
+                "src": "media/short_decks/c21/s05.webp",
+                "depth": "media/short_decks/c21/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2867,7 +3746,54 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c22/audio.m4a",
+            "duration": 113.85,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c22/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 8.06,
+                "src": "media/short_decks/c22/s01.webp",
+                "depth": "media/short_decks/c22/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.0,
+                "src": "media/short_decks/c22/s02.webp",
+                "depth": "media/short_decks/c22/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 44.88,
+                "src": "media/short_decks/c22/s03.webp",
+                "depth": "media/short_decks/c22/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.64,
+                "src": "media/short_decks/c22/s04.webp",
+                "depth": "media/short_decks/c22/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 79.92,
+                "src": "media/short_decks/c22/s05.webp",
+                "depth": "media/short_decks/c22/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.94,
+                "src": "media/short_decks/c22/s06.webp",
+                "depth": "media/short_decks/c22/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c23_ch14_1",
@@ -2878,7 +3804,54 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c23/audio.m4a",
+            "duration": 107.48,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c23/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.0,
+                "src": "media/short_decks/c23/s01.webp",
+                "depth": "media/short_decks/c23/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.58,
+                "src": "media/short_decks/c23/s02.webp",
+                "depth": "media/short_decks/c23/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.64,
+                "src": "media/short_decks/c23/s03.webp",
+                "depth": "media/short_decks/c23/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 57.94,
+                "src": "media/short_decks/c23/s04.webp",
+                "depth": "media/short_decks/c23/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 90.0,
+                "src": "media/short_decks/c23/s05.webp",
+                "depth": "media/short_decks/c23/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.86,
+                "src": "media/short_decks/c23/s06.webp",
+                "depth": "media/short_decks/c23/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c24_ch14_2",
@@ -2889,7 +3862,42 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c24/audio.m4a",
+            "duration": 117.24,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c24/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 21.38,
+                "src": "media/short_decks/c24/s01.webp",
+                "depth": "media/short_decks/c24/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.38,
+                "src": "media/short_decks/c24/s02.webp",
+                "depth": "media/short_decks/c24/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 90.96,
+                "src": "media/short_decks/c24/s03.webp",
+                "depth": "media/short_decks/c24/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 105.78,
+                "src": "media/short_decks/c24/s04.webp",
+                "depth": "media/short_decks/c24/s04_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c25_ch14_3",
@@ -2900,7 +3908,54 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c25/audio.m4a",
+            "duration": 124.64,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c25/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 12.5,
+                "src": "media/short_decks/c25/s01.webp",
+                "depth": "media/short_decks/c25/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.28,
+                "src": "media/short_decks/c25/s02.webp",
+                "depth": "media/short_decks/c25/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 53.98,
+                "src": "media/short_decks/c25/s03.webp",
+                "depth": "media/short_decks/c25/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 76.86,
+                "src": "media/short_decks/c25/s04.webp",
+                "depth": "media/short_decks/c25/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.5,
+                "src": "media/short_decks/c25/s05.webp",
+                "depth": "media/short_decks/c25/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 117.64,
+                "src": "media/short_decks/c25/s06.webp",
+                "depth": "media/short_decks/c25/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c26_ch14_4",
@@ -2911,7 +3966,54 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c26/audio.m4a",
+            "duration": 123.02,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c26/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 20.88,
+                "src": "media/short_decks/c26/s01.webp",
+                "depth": "media/short_decks/c26/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 34.14,
+                "src": "media/short_decks/c26/s02.webp",
+                "depth": "media/short_decks/c26/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.4,
+                "src": "media/short_decks/c26/s03.webp",
+                "depth": "media/short_decks/c26/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.0,
+                "src": "media/short_decks/c26/s04.webp",
+                "depth": "media/short_decks/c26/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 90.72,
+                "src": "media/short_decks/c26/s05.webp",
+                "depth": "media/short_decks/c26/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 102.56,
+                "src": "media/short_decks/c26/s06.webp",
+                "depth": "media/short_decks/c26/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -3115,7 +4217,54 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c27/audio.m4a",
+            "duration": 122.32,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c27/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 8.92,
+                "src": "media/short_decks/c27/s01.webp",
+                "depth": "media/short_decks/c27/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.34,
+                "src": "media/short_decks/c27/s02.webp",
+                "depth": "media/short_decks/c27/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 74.2,
+                "src": "media/short_decks/c27/s03.webp",
+                "depth": "media/short_decks/c27/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 83.76,
+                "src": "media/short_decks/c27/s04.webp",
+                "depth": "media/short_decks/c27/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 90.52,
+                "src": "media/short_decks/c27/s05.webp",
+                "depth": "media/short_decks/c27/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.12,
+                "src": "media/short_decks/c27/s06.webp",
+                "depth": "media/short_decks/c27/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c28_ch15_1",
@@ -3126,7 +4275,36 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c28/audio.m4a",
+            "duration": 111.8,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c28/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 18.5,
+                "src": "media/short_decks/c28/s01.webp",
+                "depth": "media/short_decks/c28/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.22,
+                "src": "media/short_decks/c28/s02.webp",
+                "depth": "media/short_decks/c28/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 90.4,
+                "src": "media/short_decks/c28/s03.webp",
+                "depth": "media/short_decks/c28/s03_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c29_ch15_2",
@@ -3137,7 +4315,48 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c29/audio.m4a",
+            "duration": 127.2,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c29/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 13.48,
+                "src": "media/short_decks/c29/s01.webp",
+                "depth": "media/short_decks/c29/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.66,
+                "src": "media/short_decks/c29/s02.webp",
+                "depth": "media/short_decks/c29/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.1,
+                "src": "media/short_decks/c29/s03.webp",
+                "depth": "media/short_decks/c29/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.28,
+                "src": "media/short_decks/c29/s04.webp",
+                "depth": "media/short_decks/c29/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.46,
+                "src": "media/short_decks/c29/s05.webp",
+                "depth": "media/short_decks/c29/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c30_ch15_3",
@@ -3148,7 +4367,60 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c30/audio.m4a",
+            "duration": 125.64,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c30/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 16.88,
+                "src": "media/short_decks/c30/s01.webp",
+                "depth": "media/short_decks/c30/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 34.16,
+                "src": "media/short_decks/c30/s02.webp",
+                "depth": "media/short_decks/c30/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.62,
+                "src": "media/short_decks/c30/s03.webp",
+                "depth": "media/short_decks/c30/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.72,
+                "src": "media/short_decks/c30/s04.webp",
+                "depth": "media/short_decks/c30/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 91.42,
+                "src": "media/short_decks/c30/s05.webp",
+                "depth": "media/short_decks/c30/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 102.64,
+                "src": "media/short_decks/c30/s06.webp",
+                "depth": "media/short_decks/c30/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 108.4,
+                "src": "media/short_decks/c30/s07.webp",
+                "depth": "media/short_decks/c30/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c31_ch15_4",
@@ -3159,7 +4431,60 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c31/audio.m4a",
+            "duration": 130.52,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c31/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 22.08,
+                "src": "media/short_decks/c31/s01.webp",
+                "depth": "media/short_decks/c31/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 33.76,
+                "src": "media/short_decks/c31/s02.webp",
+                "depth": "media/short_decks/c31/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 51.02,
+                "src": "media/short_decks/c31/s03.webp",
+                "depth": "media/short_decks/c31/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 71.94,
+                "src": "media/short_decks/c31/s04.webp",
+                "depth": "media/short_decks/c31/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.44,
+                "src": "media/short_decks/c31/s05.webp",
+                "depth": "media/short_decks/c31/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 96.74,
+                "src": "media/short_decks/c31/s06.webp",
+                "depth": "media/short_decks/c31/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 107.44,
+                "src": "media/short_decks/c31/s07.webp",
+                "depth": "media/short_decks/c31/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -3368,7 +4693,60 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c32/audio.m4a",
+            "duration": 123.53,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c32/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.0,
+                "src": "media/short_decks/c32/s01.webp",
+                "depth": "media/short_decks/c32/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 15.86,
+                "src": "media/short_decks/c32/s02.webp",
+                "depth": "media/short_decks/c32/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 46.46,
+                "src": "media/short_decks/c32/s03.webp",
+                "depth": "media/short_decks/c32/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 56.1,
+                "src": "media/short_decks/c32/s04.webp",
+                "depth": "media/short_decks/c32/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.66,
+                "src": "media/short_decks/c32/s05.webp",
+                "depth": "media/short_decks/c32/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.78,
+                "src": "media/short_decks/c32/s06.webp",
+                "depth": "media/short_decks/c32/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.46,
+                "src": "media/short_decks/c32/s07.webp",
+                "depth": "media/short_decks/c32/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c33_ch16_1",
@@ -3379,7 +4757,48 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c33/audio.m4a",
+            "duration": 124.04,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c33/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 21.32,
+                "src": "media/short_decks/c33/s01.webp",
+                "depth": "media/short_decks/c33/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.48,
+                "src": "media/short_decks/c33/s02.webp",
+                "depth": "media/short_decks/c33/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.18,
+                "src": "media/short_decks/c33/s03.webp",
+                "depth": "media/short_decks/c33/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.1,
+                "src": "media/short_decks/c33/s04.webp",
+                "depth": "media/short_decks/c33/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 105.14,
+                "src": "media/short_decks/c33/s05.webp",
+                "depth": "media/short_decks/c33/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c34_ch16_2",
@@ -3390,7 +4809,54 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c34/audio.m4a",
+            "duration": 116.38,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c34/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 7.9,
+                "src": "media/short_decks/c34/s01.webp",
+                "depth": "media/short_decks/c34/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 34.24,
+                "src": "media/short_decks/c34/s02.webp",
+                "depth": "media/short_decks/c34/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 48.66,
+                "src": "media/short_decks/c34/s03.webp",
+                "depth": "media/short_decks/c34/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 70.62,
+                "src": "media/short_decks/c34/s04.webp",
+                "depth": "media/short_decks/c34/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 85.76,
+                "src": "media/short_decks/c34/s05.webp",
+                "depth": "media/short_decks/c34/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 96.02,
+                "src": "media/short_decks/c34/s06.webp",
+                "depth": "media/short_decks/c34/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c35_ch16_3",
@@ -3401,7 +4867,42 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c35/audio.m4a",
+            "duration": 129.13,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c35/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 33.48,
+                "src": "media/short_decks/c35/s01.webp",
+                "depth": "media/short_decks/c35/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 79.3,
+                "src": "media/short_decks/c35/s02.webp",
+                "depth": "media/short_decks/c35/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.24,
+                "src": "media/short_decks/c35/s03.webp",
+                "depth": "media/short_decks/c35/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 106.24,
+                "src": "media/short_decks/c35/s04.webp",
+                "depth": "media/short_decks/c35/s04_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c36_ch16_4",
@@ -3412,7 +4913,48 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c36/audio.m4a",
+            "duration": 109.6,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c36/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.96,
+                "src": "media/short_decks/c36/s01.webp",
+                "depth": "media/short_decks/c36/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 20.26,
+                "src": "media/short_decks/c36/s02.webp",
+                "depth": "media/short_decks/c36/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 35.96,
+                "src": "media/short_decks/c36/s03.webp",
+                "depth": "media/short_decks/c36/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.52,
+                "src": "media/short_decks/c36/s04.webp",
+                "depth": "media/short_decks/c36/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.6,
+                "src": "media/short_decks/c36/s05.webp",
+                "depth": "media/short_decks/c36/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
